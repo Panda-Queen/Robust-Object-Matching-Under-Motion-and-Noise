@@ -1,4 +1,4 @@
-# Video Object Tracker (PyQt6 + OpenCV)
+# Robust-Object-Matching-Under-Motion-and-Noise (PyQt6 + OpenCV)
 
 A desktop computer vision application that:
 1) extracts moving-object crops from a video,
